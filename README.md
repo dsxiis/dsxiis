@@ -1,8 +1,5 @@
 <a href="https://x.com/dsxiiiis"><img src="assets/capa.svg" width="100%" alt="dsxiis. Video Editor. Motion Design / AI. Creative Director at 3P Marketing."></a>
 
-Creative Director at 3P Marketing 🇧🇷<br>
-Video editing, motion design & AI-powered creativity. I post on [X](https://x.com/dsxiiiis).
-
 ### Work
 
 Click a video to watch it in full.
