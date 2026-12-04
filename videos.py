@@ -17,4 +17,6 @@ for ident, ini, dur, nome in TRECHOS:
         f.putalpha(m)
         q[i] = Image.new("RGBA", (LADO + 2 * VAO, LADO + 2 * VAO), (0, 0, 0, 0))
         q[i].paste(f, (VAO, VAO))
+    if nome in ("dono-logo", "aquapulse", "zela360"):  # começa no logo pronto, não na tela vazia
+        q = q[-FPS:] + q[:-FPS]
     q[0].save(f"assets/{nome}.webp", save_all=True, append_images=q[1:], duration=1000 // FPS, loop=0, quality=62, method=4)
