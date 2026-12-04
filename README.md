@@ -7,14 +7,7 @@ Video editing, motion design & AI-powered creativity. I post on [X](https://x.co
 
 Click a video to watch it in full.
 
-<p>
-<a href="https://x.com/dsxiiiis/status/2061812579496788033"><img src="assets/dono-film.webp" width="32.5%" alt="Motion film for dono.ai"></a>
-<a href="https://x.com/dsxiiiis/status/2062186543637496303"><img src="assets/aquapulse.webp" width="32.5%" alt="Logo animation for Aquapulse"></a>
-<a href="https://x.com/dsxiiiis/status/2063960126382354543"><img src="assets/tento.webp" width="32.5%" alt="Motion film for a video production company"></a>
-<a href="https://x.com/dsxiiiis/status/2062293246630330745"><img src="assets/zela360.webp" width="32.5%" alt="Logo animation for zela360"></a>
-<a href="https://x.com/dsxiiiis/status/2064482925123649980"><img src="assets/create.webp" width="32.5%" alt="Motion film for Create"></a>
-<a href="https://x.com/dsxiiiis/status/2061944951865319776"><img src="assets/dono-logo.webp" width="32.5%" alt="Logo animation for dono.ai"></a>
-</p>
+<p><a href="https://x.com/dsxiiiis/status/2061812579496788033"><img src="assets/dono-film.webp" width="33.3%" alt="Motion film for dono.ai"></a><a href="https://x.com/dsxiiiis/status/2062186543637496303"><img src="assets/aquapulse.webp" width="33.3%" alt="Logo animation for Aquapulse"></a><a href="https://x.com/dsxiiiis/status/2063960126382354543"><img src="assets/tento.webp" width="33.3%" alt="Motion film for a video production company"></a><a href="https://x.com/dsxiiiis/status/2062293246630330745"><img src="assets/zela360.webp" width="33.3%" alt="Logo animation for zela360"></a><a href="https://x.com/dsxiiiis/status/2064482925123649980"><img src="assets/create.webp" width="33.3%" alt="Motion film for Create"></a><a href="https://x.com/dsxiiiis/status/2061944951865319776"><img src="assets/dono-logo.webp" width="33.3%" alt="Logo animation for dono.ai"></a></p>
 
 ### Open source
 
