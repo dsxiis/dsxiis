@@ -1,30 +1,3 @@
-<a href="https://x.com/dsxiiiis"><img src="assets/capa.svg" width="100%" alt="dsxiis. Video Editor. Motion Design / AI. Creative Director at 3P Marketing."></a>
+<p align="center"><a href="https://x.com/dsxiiiis"><img src="assets/nome.webp" width="100%" alt="dsxiis. Video, motion, AI."></a><a href="https://x.com/dsxiiiis"><img src="assets/sobre.webp" width="66.66%" alt="I make videos, motion and apps."></a><a href="https://x.com/dsxiiiis/media"><img src="assets/trabalhos.avif" width="33.33%" alt="My videos playing on a phone"></a><a href="https://github.com/dsxiis?tab=repositories"><img src="assets/ferramentas.webp" width="100%" alt="Stack: Premiere Pro, After Effects, Blender, Remotion, Three.js, Claude"></a></p>
 
-### Work
-
-Click a video to watch it in full.
-
-<p><a href="https://x.com/dsxiiiis/status/2061812579496788033"><img src="assets/dono-film.webp" width="33.3%" alt="Motion film for dono.ai"></a><a href="https://x.com/dsxiiiis/status/2062186543637496303"><img src="assets/aquapulse.webp" width="33.3%" alt="Logo animation for Aquapulse"></a><a href="https://x.com/dsxiiiis/status/2063960126382354543"><img src="assets/tento.webp" width="33.3%" alt="Motion film for a video production company"></a><a href="https://x.com/dsxiiiis/status/2062293246630330745"><img src="assets/zela360.webp" width="33.3%" alt="Logo animation for zela360"></a><a href="https://x.com/dsxiiiis/status/2064482925123649980"><img src="assets/create.webp" width="33.3%" alt="Motion film for Create"></a><a href="https://x.com/dsxiiiis/status/2061944951865319776"><img src="assets/dono-logo.webp" width="33.3%" alt="Logo animation for dono.ai"></a></p>
-
-### Open source
-
-<a href="https://github.com/dsxiis/cortina"><img src="assets/cortina.svg" width="100%" alt="Cortina. Hides menu bar icons on macOS 27."></a>
-
-<details>
-<summary><b>What I work with</b></summary>
-<br>
-
-- **Editing:** Premiere Pro, After Effects
-- **Motion in code:** Remotion, Three.js, SVG
-- **3D:** Blender
-- **AI:** Claude
-
-</details>
-
-<details>
-<summary><b>How the banner works</b></summary>
-<br>
-
-It is a single SVG with no JavaScript. The playhead crosses the timeline, selects the text on each clip, and the eyes follow it. [`gerar.py`](gerar.py) draws it.
-
-</details>
+<p align="center"><a href="https://x.com/dsxiiiis"><img src="assets/botao-x.svg" height="44" alt="X / Twitter"></a> <a href="https://github.com/dsxiis/cortina"><img src="assets/botao-cortina.svg" height="44" alt="Cortina"></a></p>
